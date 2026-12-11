@@ -1,0 +1,95 @@
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================================================
+# DuckDB & Generated Data Artifacts
+# ============================================================================
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated synthetic raw & seed CSVs (recreated via generate_sample_data.py)
+data/raw/*.csv
+data/seeds/*.csv
+!data/raw/.gitkeep
+!data/seeds/.gitkeep
+
+# ============================================================================
+# Excel & Temporary Office Lock Files
+# ============================================================================
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+reporting/excel/*.xlsx
+!reporting/excel/.gitkeep
+
+# ============================================================================
+# Visual Studio & SQL Server Data Tools (SSDT)
+# ============================================================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.log
+
+# ============================================================================
+# OS & Editor Metadata
+# ============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
